@@ -1,20 +1,20 @@
 ---
 profile:
-  uuid: 9d8ece01-7874-44b7-8231-e5889f269cfa
+  uuid: 2bdc5588-a3ea-408d-bc81-1f0aa7a432fa
   metadata:
-    title: "Information security manual OFFICIAL: Sensitive Baseline"
-    published: 2026-09-03T23:10:47.63884244Z
-    last-modified: 2026-09-03T23:10:47.63884244Z
-    version: 2026.09.4
+    title: 'Information security manual OFFICIAL: Sensitive Baseline'
+    published: '2026-12-18T03:29:49.412764Z'
+    last-modified: '2026-12-18T03:29:49.412764Z'
+    version: 2026.12.18
     oscal-version: 1.1.2
     links:
-    - href: '#96c1b5f8-1434-4c76-8907-f3a856c4f1bf'
+    - href: '#219d4c4f-3a5c-4ab1-97e1-35688436618f'
       rel: canonical
     - href: '#04e23f98-d357-470a-af00-6bd841c9a23d'
       rel: latest-version
-    - href: '#ce140f46-a360-49f3-8377-b203011c7083'
+    - href: '#a4c0d36b-d26f-42fd-8c09-ad229d2001ae'
       rel: predecessor-version
-    - href: '#c5b34440-f536-4cde-8e47-0f9730a28e4c'
+    - href: '#bf624615-a1d3-4d69-801c-5a99658212a3'
       rel: successor-version
     roles:
     - id: prepared-by
@@ -37,14 +37,14 @@ profile:
         - PO Box 5076
         city: Kingston
         state: ACT
-        postal-code: "2604"
+        postal-code: '2604'
         country: AU
     responsible-parties:
     - role-id: prepared-by
       party-uuids:
       - ae0012b5-2a98-4610-ba74-08928451a4c0
   imports:
-  - href: '#3de3ba7d-99df-47e9-bb1c-366caed7b5ac'
+  - href: '#1c40c21d-cbee-495c-a0b2-f84dcc8c4b92'
     include-controls:
     - with-ids:
       - ism-principle-gov-01
@@ -187,6 +187,7 @@ profile:
       - ism-1794
       - ism-1451
       - ism-1572
+      - ism-2168
       - ism-1573
       - ism-1574
       - ism-1575
@@ -441,8 +442,6 @@ profile:
       - ism-0843
       - ism-1490
       - ism-1656
-      - ism-1870
-      - ism-1871
       - ism-1657
       - ism-1658
       - ism-0955
@@ -481,6 +480,7 @@ profile:
       - ism-2112
       - ism-2113
       - ism-2114
+      - ism-2169
       - ism-1748
       - ism-1859
       - ism-1667
@@ -630,7 +630,6 @@ profile:
       - ism-1505
       - ism-1401
       - ism-1872
-      - ism-1873
       - ism-1874
       - ism-1682
       - ism-1894
@@ -703,25 +702,40 @@ profile:
       - ism-2150
       - ism-1493
       - ism-1643
+      - ism-1807
+      - ism-2170
+      - ism-2171
+      - ism-2172
+      - ism-2173
+      - ism-2174
+      - ism-2175
+      - ism-2176
+      - ism-2177
+      - ism-2178
+      - ism-2179
+      - ism-2180
+      - ism-2181
+      - ism-2182
+      - ism-2183
+      - ism-2184
+      - ism-2185
+      - ism-2186
+      - ism-2187
+      - ism-2188
+      - ism-2189
+      - ism-2190
+      - ism-2191
+      - ism-2192
+      - ism-2193
+      - ism-2194
+      - ism-2195
+      - ism-2196
+      - ism-2197
+      - ism-2198
+      - ism-2199
+      - ism-2200
       - ism-1143
       - ism-0298
-      - ism-1876
-      - ism-1690
-      - ism-1691
-      - ism-1692
-      - ism-1901
-      - ism-1693
-      - ism-1877
-      - ism-1694
-      - ism-1695
-      - ism-1696
-      - ism-1902
-      - ism-1878
-      - ism-1751
-      - ism-1879
-      - ism-1697
-      - ism-1903
-      - ism-1904
       - ism-1905
       - ism-1704
       - ism-0304
@@ -768,19 +782,17 @@ profile:
       - ism-1228
       - ism-2153
       - ism-1988
-      - ism-1989
-      - ism-1807
       - ism-1808
-      - ism-1698
-      - ism-1699
-      - ism-1700
-      - ism-1701
-      - ism-1702
-      - ism-1752
-      - ism-1703
-      - ism-1900
-      - ism-1921
+      - ism-2201
+      - ism-2202
+      - ism-2203
+      - ism-2204
+      - ism-2205
+      - ism-2206
+      - ism-2207
+      - ism-2208
       - ism-2118
+      - ism-2209
       - ism-2119
       - ism-0400
       - ism-1419
@@ -819,11 +831,32 @@ profile:
       - ism-2052
       - ism-1798
       - ism-2053
+      - ism-2210
+      - ism-2211
+      - ism-2212
+      - ism-2213
+      - ism-2214
+      - ism-2215
+      - ism-2216
+      - ism-2217
+      - ism-2218
+      - ism-2219
+      - ism-2220
+      - ism-2221
+      - ism-2222
+      - ism-2223
+      - ism-2224
+      - ism-2225
+      - ism-2226
+      - ism-2227
+      - ism-2228
+      - ism-2229
       - ism-2026
       - ism-2027
       - ism-2028
       - ism-2102
       - ism-2029
+      - ism-2230
       - ism-2154
       - ism-2030
       - ism-2031
@@ -973,6 +1006,9 @@ profile:
       - ism-1627
       - ism-1628
       - ism-2017
+      - ism-2231
+      - ism-2232
+      - ism-2233
       - ism-1782
       - ism-1800
       - ism-2161
@@ -1128,26 +1164,26 @@ profile:
     as-is: true
   back-matter:
     resources:
-    - uuid: 3de3ba7d-99df-47e9-bb1c-366caed7b5ac
+    - uuid: 1c40c21d-cbee-495c-a0b2-f84dcc8c4b92
       title: Information security manual
       rlinks:
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_catalog.xml
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_catalog.xml
         media-type: application/xml
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_catalog.json
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_catalog.json
         media-type: application/json
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_catalog.yaml
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_catalog.yaml
         media-type: application/oscal+yaml
-    - uuid: 96c1b5f8-1434-4c76-8907-f3a856c4f1bf
-      title: "Information security manual OFFICIAL: Sensitive Baseline"
+    - uuid: 219d4c4f-3a5c-4ab1-97e1-35688436618f
+      title: 'Information security manual OFFICIAL: Sensitive Baseline'
       rlinks:
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml
         media-type: application/xml
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json
         media-type: application/json
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml
         media-type: application/oscal+yaml
     - uuid: 04e23f98-d357-470a-af00-6bd841c9a23d
-      title: "Information security manual OFFICIAL: Sensitive Baseline - latest version"
+      title: 'Information security manual OFFICIAL: Sensitive Baseline - latest version'
       rlinks:
       - href: https://www.cyber.gov.au/ism/oscal/latest-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml
         media-type: application/xml
@@ -1155,21 +1191,21 @@ profile:
         media-type: application/json
       - href: https://www.cyber.gov.au/ism/oscal/latest-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml
         media-type: application/oscal+yaml
-    - uuid: ce140f46-a360-49f3-8377-b203011c7083
-      title: "Information security manual OFFICIAL: Sensitive Baseline - predecessor version"
+    - uuid: a4c0d36b-d26f-42fd-8c09-ad229d2001ae
+      title: 'Information security manual OFFICIAL: Sensitive Baseline - predecessor version'
       rlinks:
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml
         media-type: application/xml
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json
         media-type: application/json
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml
         media-type: application/oscal+yaml
-    - uuid: c5b34440-f536-4cde-8e47-0f9730a28e4c
-      title: "Information security manual OFFICIAL: Sensitive Baseline - successor version"
+    - uuid: bf624615-a1d3-4d69-801c-5a99658212a3
+      title: 'Information security manual OFFICIAL: Sensitive Baseline - successor version'
       rlinks:
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml
         media-type: application/xml
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json
         media-type: application/json
-      - href: https://www.cyber.gov.au/ism/oscal/v2026.09.4/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml
+      - href: https://www.cyber.gov.au/ism/oscal/v2026.12.18/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml
         media-type: application/oscal+yaml

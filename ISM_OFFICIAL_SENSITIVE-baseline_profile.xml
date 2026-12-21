@@ -1,20 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<profile xmlns="http://csrc.nist.gov/ns/oscal/1.0"
-         uuid="9d8ece01-7874-44b7-8231-e5889f269cfa">
+<profile xmlns="http://csrc.nist.gov/ns/oscal/1.0" uuid="2bdc5588-a3ea-408d-bc81-1f0aa7a432fa">
    <metadata>
       <title>Information security manual OFFICIAL: Sensitive Baseline</title>
-      <published>2026-09-03T23:10:47.63884244Z</published>
-      <last-modified>2026-09-03T23:10:47.63884244Z</last-modified>
-      <version>2026.09.4</version>
+      <published>2026-12-18T03:29:49.412764Z</published>
+      <last-modified>2026-12-18T03:29:49.412764Z</last-modified>
+      <version>2026.12.18</version>
       <oscal-version>1.1.2</oscal-version>
-      <link rel="canonical" href="#96c1b5f8-1434-4c76-8907-f3a856c4f1bf"/>
-      <link rel="latest-version" href="#04e23f98-d357-470a-af00-6bd841c9a23d"/>
-      <link rel="predecessor-version" href="#ce140f46-a360-49f3-8377-b203011c7083"/>
-      <link rel="successor-version" href="#c5b34440-f536-4cde-8e47-0f9730a28e4c"/>
+      <link href="#219d4c4f-3a5c-4ab1-97e1-35688436618f" rel="canonical"/>
+      <link href="#04e23f98-d357-470a-af00-6bd841c9a23d" rel="latest-version"/>
+      <link href="#a4c0d36b-d26f-42fd-8c09-ad229d2001ae" rel="predecessor-version"/>
+      <link href="#bf624615-a1d3-4d69-801c-5a99658212a3" rel="successor-version"/>
       <role id="prepared-by">
          <title>Document creator</title>
       </role>
-      <party type="organization" uuid="ae0012b5-2a98-4610-ba74-08928451a4c0">
+      <party uuid="ae0012b5-2a98-4610-ba74-08928451a4c0" type="organization">
          <name>Australian Cyber Security Centre</name>
          <short-name>ACSC</short-name>
          <link href="https://www.cyber.gov.au" rel="homepage"/>
@@ -33,7 +32,7 @@
          <party-uuid>ae0012b5-2a98-4610-ba74-08928451a4c0</party-uuid>
       </responsible-party>
    </metadata>
-   <import href="#3de3ba7d-99df-47e9-bb1c-366caed7b5ac">
+   <import href="#1c40c21d-cbee-495c-a0b2-f84dcc8c4b92">
       <include-controls>
          <with-id>ism-principle-gov-01</with-id>
          <with-id>ism-principle-gov-08</with-id>
@@ -175,6 +174,7 @@
          <with-id>ism-1794</with-id>
          <with-id>ism-1451</with-id>
          <with-id>ism-1572</with-id>
+         <with-id>ism-2168</with-id>
          <with-id>ism-1573</with-id>
          <with-id>ism-1574</with-id>
          <with-id>ism-1575</with-id>
@@ -429,8 +429,6 @@
          <with-id>ism-0843</with-id>
          <with-id>ism-1490</with-id>
          <with-id>ism-1656</with-id>
-         <with-id>ism-1870</with-id>
-         <with-id>ism-1871</with-id>
          <with-id>ism-1657</with-id>
          <with-id>ism-1658</with-id>
          <with-id>ism-0955</with-id>
@@ -469,6 +467,7 @@
          <with-id>ism-2112</with-id>
          <with-id>ism-2113</with-id>
          <with-id>ism-2114</with-id>
+         <with-id>ism-2169</with-id>
          <with-id>ism-1748</with-id>
          <with-id>ism-1859</with-id>
          <with-id>ism-1667</with-id>
@@ -618,7 +617,6 @@
          <with-id>ism-1505</with-id>
          <with-id>ism-1401</with-id>
          <with-id>ism-1872</with-id>
-         <with-id>ism-1873</with-id>
          <with-id>ism-1874</with-id>
          <with-id>ism-1682</with-id>
          <with-id>ism-1894</with-id>
@@ -691,25 +689,40 @@
          <with-id>ism-2150</with-id>
          <with-id>ism-1493</with-id>
          <with-id>ism-1643</with-id>
+         <with-id>ism-1807</with-id>
+         <with-id>ism-2170</with-id>
+         <with-id>ism-2171</with-id>
+         <with-id>ism-2172</with-id>
+         <with-id>ism-2173</with-id>
+         <with-id>ism-2174</with-id>
+         <with-id>ism-2175</with-id>
+         <with-id>ism-2176</with-id>
+         <with-id>ism-2177</with-id>
+         <with-id>ism-2178</with-id>
+         <with-id>ism-2179</with-id>
+         <with-id>ism-2180</with-id>
+         <with-id>ism-2181</with-id>
+         <with-id>ism-2182</with-id>
+         <with-id>ism-2183</with-id>
+         <with-id>ism-2184</with-id>
+         <with-id>ism-2185</with-id>
+         <with-id>ism-2186</with-id>
+         <with-id>ism-2187</with-id>
+         <with-id>ism-2188</with-id>
+         <with-id>ism-2189</with-id>
+         <with-id>ism-2190</with-id>
+         <with-id>ism-2191</with-id>
+         <with-id>ism-2192</with-id>
+         <with-id>ism-2193</with-id>
+         <with-id>ism-2194</with-id>
+         <with-id>ism-2195</with-id>
+         <with-id>ism-2196</with-id>
+         <with-id>ism-2197</with-id>
+         <with-id>ism-2198</with-id>
+         <with-id>ism-2199</with-id>
+         <with-id>ism-2200</with-id>
          <with-id>ism-1143</with-id>
          <with-id>ism-0298</with-id>
-         <with-id>ism-1876</with-id>
-         <with-id>ism-1690</with-id>
-         <with-id>ism-1691</with-id>
-         <with-id>ism-1692</with-id>
-         <with-id>ism-1901</with-id>
-         <with-id>ism-1693</with-id>
-         <with-id>ism-1877</with-id>
-         <with-id>ism-1694</with-id>
-         <with-id>ism-1695</with-id>
-         <with-id>ism-1696</with-id>
-         <with-id>ism-1902</with-id>
-         <with-id>ism-1878</with-id>
-         <with-id>ism-1751</with-id>
-         <with-id>ism-1879</with-id>
-         <with-id>ism-1697</with-id>
-         <with-id>ism-1903</with-id>
-         <with-id>ism-1904</with-id>
          <with-id>ism-1905</with-id>
          <with-id>ism-1704</with-id>
          <with-id>ism-0304</with-id>
@@ -756,19 +769,17 @@
          <with-id>ism-1228</with-id>
          <with-id>ism-2153</with-id>
          <with-id>ism-1988</with-id>
-         <with-id>ism-1989</with-id>
-         <with-id>ism-1807</with-id>
          <with-id>ism-1808</with-id>
-         <with-id>ism-1698</with-id>
-         <with-id>ism-1699</with-id>
-         <with-id>ism-1700</with-id>
-         <with-id>ism-1701</with-id>
-         <with-id>ism-1702</with-id>
-         <with-id>ism-1752</with-id>
-         <with-id>ism-1703</with-id>
-         <with-id>ism-1900</with-id>
-         <with-id>ism-1921</with-id>
+         <with-id>ism-2201</with-id>
+         <with-id>ism-2202</with-id>
+         <with-id>ism-2203</with-id>
+         <with-id>ism-2204</with-id>
+         <with-id>ism-2205</with-id>
+         <with-id>ism-2206</with-id>
+         <with-id>ism-2207</with-id>
+         <with-id>ism-2208</with-id>
          <with-id>ism-2118</with-id>
+         <with-id>ism-2209</with-id>
          <with-id>ism-2119</with-id>
          <with-id>ism-0400</with-id>
          <with-id>ism-1419</with-id>
@@ -807,11 +818,32 @@
          <with-id>ism-2052</with-id>
          <with-id>ism-1798</with-id>
          <with-id>ism-2053</with-id>
+         <with-id>ism-2210</with-id>
+         <with-id>ism-2211</with-id>
+         <with-id>ism-2212</with-id>
+         <with-id>ism-2213</with-id>
+         <with-id>ism-2214</with-id>
+         <with-id>ism-2215</with-id>
+         <with-id>ism-2216</with-id>
+         <with-id>ism-2217</with-id>
+         <with-id>ism-2218</with-id>
+         <with-id>ism-2219</with-id>
+         <with-id>ism-2220</with-id>
+         <with-id>ism-2221</with-id>
+         <with-id>ism-2222</with-id>
+         <with-id>ism-2223</with-id>
+         <with-id>ism-2224</with-id>
+         <with-id>ism-2225</with-id>
+         <with-id>ism-2226</with-id>
+         <with-id>ism-2227</with-id>
+         <with-id>ism-2228</with-id>
+         <with-id>ism-2229</with-id>
          <with-id>ism-2026</with-id>
          <with-id>ism-2027</with-id>
          <with-id>ism-2028</with-id>
          <with-id>ism-2102</with-id>
          <with-id>ism-2029</with-id>
+         <with-id>ism-2230</with-id>
          <with-id>ism-2154</with-id>
          <with-id>ism-2030</with-id>
          <with-id>ism-2031</with-id>
@@ -961,6 +993,9 @@
          <with-id>ism-1627</with-id>
          <with-id>ism-1628</with-id>
          <with-id>ism-2017</with-id>
+         <with-id>ism-2231</with-id>
+         <with-id>ism-2232</with-id>
+         <with-id>ism-2233</with-id>
          <with-id>ism-1782</with-id>
          <with-id>ism-1800</with-id>
          <with-id>ism-2161</with-id>
@@ -1118,50 +1153,35 @@
       <as-is>true</as-is>
    </merge>
    <back-matter>
-      <resource uuid="3de3ba7d-99df-47e9-bb1c-366caed7b5ac">
+      <resource uuid="1c40c21d-cbee-495c-a0b2-f84dcc8c4b92">
          <title>Information security manual</title>
-         <rlink media-type="application/xml"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_catalog.xml"/>
-         <rlink media-type="application/json"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_catalog.json"/>
-         <rlink media-type="application/oscal+yaml"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_catalog.yaml"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_catalog.xml" media-type="application/xml"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_catalog.json" media-type="application/json"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_catalog.yaml" media-type="application/oscal+yaml"/>
       </resource>
-      <resource uuid="96c1b5f8-1434-4c76-8907-f3a856c4f1bf">
+      <resource uuid="219d4c4f-3a5c-4ab1-97e1-35688436618f">
          <title>Information security manual OFFICIAL: Sensitive Baseline</title>
-         <rlink media-type="application/xml"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml"/>
-         <rlink media-type="application/json"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json"/>
-         <rlink media-type="application/oscal+yaml"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml" media-type="application/xml"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json" media-type="application/json"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml" media-type="application/oscal+yaml"/>
       </resource>
       <resource uuid="04e23f98-d357-470a-af00-6bd841c9a23d">
          <title>Information security manual OFFICIAL: Sensitive Baseline - latest version</title>
-         <rlink media-type="application/xml"
-                href="https://www.cyber.gov.au/ism/oscal/latest-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml"/>
-         <rlink media-type="application/json"
-                href="https://www.cyber.gov.au/ism/oscal/latest-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json"/>
-         <rlink media-type="application/oscal+yaml"
-                href="https://www.cyber.gov.au/ism/oscal/latest-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/latest-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml" media-type="application/xml"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/latest-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json" media-type="application/json"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/latest-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml" media-type="application/oscal+yaml"/>
       </resource>
-      <resource uuid="ce140f46-a360-49f3-8377-b203011c7083">
+      <resource uuid="a4c0d36b-d26f-42fd-8c09-ad229d2001ae">
          <title>Information security manual OFFICIAL: Sensitive Baseline - predecessor version</title>
-         <rlink media-type="application/xml"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml"/>
-         <rlink media-type="application/json"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json"/>
-         <rlink media-type="application/oscal+yaml"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml" media-type="application/xml"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json" media-type="application/json"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/predecessor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml" media-type="application/oscal+yaml"/>
       </resource>
-      <resource uuid="c5b34440-f536-4cde-8e47-0f9730a28e4c">
+      <resource uuid="bf624615-a1d3-4d69-801c-5a99658212a3">
          <title>Information security manual OFFICIAL: Sensitive Baseline - successor version</title>
-         <rlink media-type="application/xml"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml"/>
-         <rlink media-type="application/json"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json"/>
-         <rlink media-type="application/oscal+yaml"
-                href="https://www.cyber.gov.au/ism/oscal/v2026.09.4/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.xml" media-type="application/xml"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.json" media-type="application/json"/>
+         <rlink href="https://www.cyber.gov.au/ism/oscal/v2026.12.18/successor-version/artifacts/ISM_OFFICIAL_SENSITIVE-baseline_profile.yaml" media-type="application/oscal+yaml"/>
       </resource>
    </back-matter>
 </profile>
